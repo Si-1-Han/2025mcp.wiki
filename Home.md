@@ -34,3 +34,4 @@ MCP는 JSON-RPC 2.0 메시지를 통해서 상태 저장 프로토콜 및 초기
 📌 스터디 도구
 
 * [Claude](https://claude.ai/download)
+* [OpenAI_ChatGPT](https://openai.com/ko-KR/api)
